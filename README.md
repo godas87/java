@@ -11,10 +11,6 @@ Coleção de **pacotes Java** (DTOs, serviços, recursos REST, segurança, repos
 
 O prefixo de pacotes foi normalizado para **`com.example.app`** (código de portfólio). Se reintegrar num projeto real, alinhe com o `groupId` / estrutura da sua equipa.
 
-## Como usar num CV / entrevista
-
-Explique que isto são **trechos** que mostram como estrutura APIs e domínio; um repo público com `pom.xml` / `build.gradle` pode ser um *starter* à parte que espelhe a mesma convenção de pacotes.
-
 ## Topics sugeridos
 
 `java` `spring` `rest-api` `jwt` `portfolio` `backend`
